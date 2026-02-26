@@ -1,0 +1,648 @@
+/* === GENERAL STYLES - Light Theme === */
+body {
+    font-family: 'Roboto', 'Arial', sans-serif;
+    background-color: #f0f2f5;
+    /* Light grey background */
+    color: #333;
+    /* Dark text */
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+    overflow-y: scroll;
+}
+
+.container {
+    width: 95%;
+    max-width: 1400px;
+    margin: 0 auto;
+    padding-top: 20px;
+}
+
+a {
+    text-decoration: none;
+    color: #1a73e8;
+    /* Google Blue for links */
+}
+
+/* === HEADER (Top Bar) === */
+.light-header {
+    background-color: #ffffff;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    padding: 15px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo-text {
+    font-size: 1.6em;
+    color: #4285f4;
+    /* Prominent blue */
+    font-weight: 700;
+    margin: 0;
+}
+
+.top-nav a {
+    color: #5f6368;
+    margin-left: 25px;
+    font-weight: 500;
+    transition: color 0.2s;
+}
+
+.top-nav a:hover {
+    color: #4285f4;
+}
+
+.header-search-input {
+    padding: 8px 15px;
+    border: 1px solid #ddd;
+    border-radius: 20px;
+    width: 250px;
+    font-size: 1em;
+    outline: none;
+    transition: border-color 0.3s;
+}
+
+.header-search-input:focus {
+    border-color: #4285f4;
+}
+
+/* === MAIN PAGE LAYOUT (Sidebar and Content) === */
+.page-wrapper {
+    display: grid;
+    grid-template-columns: 250px 1fr;
+    /* Fixed sidebar width, flexible content */
+    gap: 30px;
+}
+
+.main-content {
+    min-height: 80vh;
+}
+
+.section-title {
+    font-size: 1.8em;
+    color: #333;
+    border-bottom: 2px solid #ddd;
+    padding-bottom: 10px;
+    margin-bottom: 20px;
+    font-weight: 500;
+}
+
+/* === SIDEBAR STYLES === */
+.sidebar {
+    padding-top: 20px;
+    padding-right: 15px;
+}
+
+.sidebar-block {
+    background-color: #ffffff;
+    border-radius: 8px;
+    padding: 15px;
+    margin-bottom: 20px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+}
+
+.sidebar-block h3 {
+    color: #4285f4;
+    font-size: 1.1em;
+    margin-top: 0;
+    border-bottom: 1px solid #eee;
+    padding-bottom: 10px;
+    font-weight: 600;
+}
+
+.category-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.category-list li a {
+    display: block;
+    padding: 10px 5px;
+    color: #5f6368;
+    font-weight: 400;
+    transition: background-color 0.2s, color 0.2s;
+    border-radius: 4px;
+}
+
+.category-list li a:hover,
+.category-list li a.active {
+    background-color: #e8f0fe;
+    /* Light blue hover */
+    color: #1a73e8;
+    font-weight: 500;
+}
+
+/* === APP GRID AND CARD STYLES === */
+.app-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 20px;
+}
+
+.app-card {
+    background-color: #ffffff;
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0 1px 5px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s, box-shadow 0.3s;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.app-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+.app-icon {
+    width: 60px;
+    height: 60px;
+    min-width: 60px;
+    border-radius: 12px;
+    object-fit: cover;
+    background-color: #00e6b3;
+    /* Placeholder color */
+}
+
+.card-info {
+    flex-grow: 1;
+    text-align: left;
+}
+
+.card-category {
+    font-size: 0.8em;
+    color: #5f6368;
+    margin: 0;
+}
+
+.card-title {
+    font-size: 1.1em;
+    color: #333;
+    margin: 5px 0;
+    font-weight: 600;
+}
+
+.card-downloads {
+    font-size: 0.9em;
+    color: #1a73e8;
+    font-weight: 500;
+    margin: 0;
+}
+
+.download-btn-small {
+    padding: 8px 12px;
+    background-color: #4285f4;
+    color: white;
+    font-size: 0.9em;
+    font-weight: 600;
+    border-radius: 5px;
+    text-transform: uppercase;
+    transition: background-color 0.3s;
+}
+
+.download-btn-small:hover {
+    background-color: #3367d6;
+}
+
+
+footer {
+    background-color: #ffffff;
+    color: #5f6368;
+    padding: 25px 5%;
+    text-align: center;
+    border-top: 1px solid #ddd;
+    margin-top: 40px;
+    font-size: 0.85em;
+}
+
+footer a {
+    color: #4285f4;
+    transition: color 0.3s;
+}
+
+footer a:hover {
+    color: #3367d6;
+    text-decoration: underline;
+}
+
+
+.back-to-top-btn {
+    display: none;
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+
+    background-color: #1a73e8;
+    /* Blue button */
+    color: white;
+    text-decoration: none;
+    font-size: 24px;
+    line-height: 50px;
+    width: 50px;
+    height: 50px;
+    text-align: center;
+    border-radius: 50%;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    transition: background-color 0.3s;
+    z-index: 1000;
+}
+
+.back-to-top-btn:hover {
+    background-color: #155bb5;
+}
+
+/* === RESPONSIVENESS for smaller screens === */
+@media (max-width: 900px) {
+    .page-wrapper {
+        grid-template-columns: 1fr;
+        /* Sidebar collapses to a single column */
+    }
+
+    .sidebar {
+        padding: 0 20px;
+        order: 1;
+        /* Puts the sidebar content above the main app grid on mobile */
+    }
+
+    .main-content {
+        order: 2;
+    }
+
+    .light-header {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .top-nav {
+        margin: 10px 0;
+    }
+
+    .header-search-input {
+        width: 100%;
+        margin-top: 10px;
+    }
+
+    /* Add this inside your existing @media block */
+    .app-detail-header {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    .detail-info-block {
+        text-align: center;
+    }
+
+    .app-content-area {
+        grid-template-columns: 1fr;
+        /* Stacks Description and Features */
+    }
+
+    .download-sidebar {
+        width: 100%;
+        /* Makes the download box full width on mobile */
+        box-sizing: border-box;
+    }
+}
+
+/* === APP DETAIL PAGE STYLES === */
+
+.app-detail-header {
+    display: flex;
+    align-items: flex-start;
+    gap: 30px;
+    padding: 30px;
+    background-color: #ffffff;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+    margin-bottom: 30px;
+}
+
+.detail-icon {
+    width: 120px;
+    height: 120px;
+    border-radius: 20px;
+    object-fit: cover;
+}
+
+.detail-info-block {
+    flex-grow: 1;
+    text-align: left;
+}
+
+.app-detail-title {
+    font-size: 2.2em;
+    margin: 0 0 5px;
+    color: #333;
+    font-weight: 700;
+}
+
+.app-detail-meta,
+.app-detail-category {
+    color: #5f6368;
+    margin: 5px 0;
+}
+
+.app-detail-rating {
+    font-size: 1.1em;
+    color: #fbbc05;
+    /* Yellow star color */
+    margin: 10px 0;
+}
+
+/* Download Section (Right side) */
+.download-sidebar {
+    width: 250px;
+    text-align: center;
+    background-color: #f8f8f8;
+    padding: 20px;
+    border-radius: 8px;
+    border: 1px solid #eee;
+}
+
+.download-text {
+    font-size: 1em;
+    color: #333;
+    margin-bottom: 10px;
+}
+
+.final-download-btn {
+    display: block;
+    padding: 15px 10px;
+    background-color: #4285f4;
+    /* Prominent Blue button */
+    color: white;
+    font-size: 1.2em;
+    font-weight: 700;
+    border-radius: 8px;
+    transition: background-color 0.3s;
+    text-transform: uppercase;
+}
+
+.final-download-btn:hover {
+    background-color: #3367d6;
+}
+
+.disclaimer {
+    font-size: 0.8em;
+    color: #999;
+    margin-top: 10px;
+}
+
+/* Description and Features Area */
+.app-content-area {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    /* Description wider than features */
+    gap: 30px;
+    margin-top: 30px;
+}
+
+.description-section,
+.features-section {
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+}
+
+.description-section h2,
+.features-section h2 {
+    color: #333;
+    font-weight: 600;
+    border-bottom: 1px solid #eee;
+    padding-bottom: 10px;
+    margin-top: 0;
+}
+
+.features-section ul {
+    list-style: none;
+    padding: 0;
+}
+
+.features-section li {
+    padding: 8px 0;
+    font-size: 1em;
+    color: #5f6368;
+    border-bottom: 1px dotted #ddd;
+}
+
+/* Ensure the last list item doesn't have a border */
+.features-section li:last-child {
+    border-bottom: none;
+}
+
+
+
+/* === SCREENSHOT GALLERY STYLES (Most Robust Fix) === */
+
+/* 1. Container that controls the layout */
+.screenshot-gallery-container {
+    padding: 0 30px;
+    margin-bottom: 30px;
+    /* CRITICAL: Ensures the scrollable area is defined */
+    width: 100%;
+    box-sizing: border-box;
+    /* Includes padding in the width calculation */
+}
+
+/* 2. The flex box that holds the images */
+.screenshot-gallery {
+    display: flex;
+    gap: 15px;
+
+    /* CRITICAL: Forces images to sit on a single line */
+    flex-wrap: nowrap;
+
+    /* CRITICAL: Allows horizontal scrolling/swiping when content overflows */
+    overflow-x: auto;
+
+    padding-bottom: 10px;
+    /* Space for scrollbar on desktop */
+}
+
+/* 3. Style for the individual images */
+.screenshot-gallery img {
+    height: 250px;
+    width: auto;
+    border-radius: 8px;
+    object-fit: cover;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+
+    /* CRITICAL: Prevents images from shrinking, forcing the overflow/scroll */
+    flex-shrink: 0;
+}
+
+/* Optional: Hides the scrollbar but keeps the swipe functionality */
+.screenshot-gallery::-webkit-scrollbar {
+    display: none;
+}
+
+.screenshot-gallery {
+    -ms-overflow-style: none;
+    /* IE and Edge */
+    scrollbar-width: none;
+    /* Firefox */
+}
+
+/* === DETAILED SPECS BOX STYLES === */
+.specs-box-section {
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+    margin-top: 20px;
+}
+
+.specs-box-section h2 {
+    font-size: 1.5em;
+    color: #333;
+    font-weight: 600;
+    border-bottom: 1px solid #eee;
+    padding-bottom: 10px;
+    margin-top: 0;
+    margin-bottom: 15px;
+}
+
+.specs-grid {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    /* Label column, Value column */
+    gap: 10px 20px;
+    font-size: 1em;
+}
+
+.specs-grid p {
+    margin: 0;
+    padding: 5px 0;
+}
+
+.specs-grid p:nth-child(odd) {
+    /* Label column (e.g., "Updated On:") */
+    color: #5f6368;
+    font-weight: 400;
+}
+
+.specs-grid p:nth-child(even) {
+    /* Value column (e.g., "November 16, 2025") */
+    color: #333;
+    font-weight: 500;
+}
+
+@font-face {
+    font-family: 'MyCustomFont';
+    src: url('myfont.ttf');
+}
+
+.access-text {
+    font-family: 'MyCustomFont', sans-serif;
+}
+
+.header-logo {
+    max-height: 100px;
+    /* Adjust this number to fit your header nicely */
+    width: auto;
+}
+
+.highlight {
+    background-color: #fff59d;
+    /* Soft yellow highlight */
+    font-weight: bold;
+    border-radius: 2px;
+}
+
+/* Dark Mode Colors */
+body.dark-theme {
+    background-color: #121212;
+    color: #e0e0e0;
+}
+
+.dark-theme .light-header,
+.dark-theme .sidebar-block,
+.dark-theme .app-card,
+.dark-theme footer,
+.dark-theme .description-section,
+.dark-theme .features-section {
+    background-color: #1e1e1e;
+    color: #fff;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.5);
+}
+
+.dark-theme .card-title,
+.dark-theme .section-title {
+    color: #fff;
+}
+
+.dark-theme .header-search-input {
+    background: #333;
+    color: white;
+    border-color: #444;
+}
+
+/* Modal Background */
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 2000;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.6);
+    /* Dim background */
+    backdrop-filter: blur(5px);
+}
+
+/* Modal Box */
+.modal-content {
+    background-color: white;
+    margin: 10% auto;
+    padding: 30px;
+    border-radius: 15px;
+    width: 90%;
+    max-width: 500px;
+    position: relative;
+    box-shadow: 0 5px 30px rgba(0, 0, 0, 0.3);
+}
+
+.dark-theme .modal-content {
+    background-color: #1e1e1e;
+    color: white;
+}
+
+.close-button {
+    position: absolute;
+    right: 20px;
+    top: 10px;
+    font-size: 28px;
+    cursor: pointer;
+}
+
+form input,
+form textarea {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0 20px 0;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-family: inherit;
+}
+
+.related-section {
+    margin-top: 50px;
+    padding-top: 20px;
+    border-top: 2px solid #ddd;
+}
+
+.dark-theme .related-section {
+    border-top-color: #333;
+}
+
+.app-icon {
+    aspect-ratio: 1/1;
+    object-fit: cover;
+    border: 1px solid rgba(0, 0, 0, 0.1);
+}

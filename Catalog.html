@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LuckyX MODS - Game & App Mods</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* Quick style for the new empty state */
+        .no-results {
+            display: none;
+            text-align: center;
+            padding: 40px;
+            color: #666;
+            width: 100%;
+            grid-column: 1 / -1;
+            /* Spans across the whole grid */
+        }
+    </style>
+</head>
+
+<body>
+    <header class="light-header">
+        <a href="index.html" style="text-decoration: none;">
+            <h1 class="logo-text">LuckyX</h1>
+        </a>
+        <nav class="top-nav">
+            <li><a href="#" data-category-filter="all" class="active">All Games & Apps</a></li>
+            <a href="#">Games</a>
+            <a href="#">Apps</a>
+            <a href="#">New Releases</a>
+            <a href="javascript:void(0)" id="openRequest">Request Mod</a>
+            <button id="theme-toggle"
+                style="cursor:pointer; background:none; border:none; font-size:1.2rem;">🌙</button>
+        </nav>
+        <div class="header-search">
+            <input type="text" id="searchInput" aria-label="Search games and apps" placeholder="Search games & apps..."
+                class="search-input header-search-input">
+        </div>
+        <img src="logox.png" alt="LUCKYX Logo" class="header-logo">
+    </header>
+
+    <div class="page-wrapper container">
+
+        <aside class="sidebar">
+            <div class="sidebar-block">
+                <h3>App Categories</h3>
+                <ul class="category-list">
+                    <li><a href="#" data-category-filter="all" class="active">All Games & Apps</a></li>
+                    <li><a href="#" data-category-filter="action">Action</a></li>
+                    <li><a href="#" data-category-filter="games">Games</a></li>
+                    <li><a href="#" data-category-filter="strategy">Strategy</a></li>
+                    <li><a href="#" data-category-filter="tools">Utility Tools</a></li>
+                    <li><a href="#" data-category-filter="video">Video Streaming</a></li>
+                </ul>
+            </div>
+        </aside>
+
+        <main class="main-content">
+            <h2 class="section-title">Latest Updates</h2>
+
+            <div class="app-grid" id="appGrid">
+
+                <div id="noResults" class="no-results">
+                    <h3>No mods found!</h3>
+                    <p>Try searching for a different term or change the category.</p>
+                </div>
+
+                <div class="app-card app-item" data-category="video">
+                    <img src="/Icons/netflix icon.jpeg" alt="Netflix Icon" class="app-icon">
+                    <div class="card-info">
+                        <p class="card-category">Video Streaming</p>
+                        <h3 class="card-title">Netflix Mod APK</h3>
+                        <p class="card-downloads">1.2M Downloads</p>
+                    </div>
+                    <a href="netflix-details.html" class="download-btn-small">↓ MOD APK</a>
+                </div>
+
+                <div class="app-card app-item" data-category="video">
+                    <img src="/Icons/MOVIE BOX icon.jpeg" alt="MovieBox Icon" class="app-icon">
+                    <div class="card-info">
+                        <p class="card-category">Video Streaming</p>
+                        <h3 class="card-title">Moviebox APK</h3>
+                        <p class="card-downloads">500K Downloads</p>
+                    </div>
+                    <a href="moviebox.html" class="download-btn-small">↓ MOD APK</a>
+                </div>
+
+                <div class="app-card app-item" data-category="tools">
+                    <img src="/Icons/Canva - icon.jpeg" alt="Canva Icon" class="app-icon">
+                    <div class="card-info">
+                        <p class="card-category">Utility Tool</p>
+                        <h3 class="card-title">Canva Pro</h3>
+                        <p class="card-downloads">5M Downloads</p>
+                    </div>
+                    <a href="canva-dets.html" class="download-btn-small">↓ MOD APK</a>
+                </div>
+
+                <div class="app-card app-item" data-category="games">
+                    <img src="/Icons/wrest icon.webp" alt="Wrestling Empire Icon" class="app-icon">
+                    <div class="card-info">
+                        <p class="card-category">Games</p>
+                        <h3 class="card-title">Wrestling Empire</h3>
+                        <p class="card-downloads">500k+ Downloads</p>
+                    </div>
+                    <a href="wrestling-empire-dets.html" class="download-btn-small">↓ Download</a>
+                </div>
+
+                <div class="app-card app-item" data-category="games">
+                    <img src="Icons/gta-vice-city-netflix icon.jpg" alt="GTA Vice City Icon" class="app-icon">
+                    <div class="card-info">
+                        <p class="card-category">Games</p>
+                        <h3 class="card-title">GTA Vice City DE</h3>
+                        <p class="card-downloads">1.2M Downloads</p>
+                    </div>
+                    <a href="gta-vice-deatils.html" class="download-btn-small">↓ Download</a>
+                </div>
+
+                <div class="app-card app-item" data-category="action">
+                    <img src="Icons/gta sa defi icon.webp" alt="GTA SA Icon" class="app-icon">
+                    <div class="card-info">
+                        <p class="card-category">Action</p>
+                        <h3 class="card-title">GTA: San Andreas</h3>
+                        <p class="card-downloads">10k+ Downloads</p>
+                    </div>
+                    <a href="gta-defi-dets.html" class="download-btn-small">↓ Download</a>
+
+                </div>
+
+
+
+                <div class="app-card app-item" data-category="action">
+                    <img src="Icons/bully-anniversary-edition ICON.jpg" alt="bully Icon" class="app-icon">
+                    <div class="card-info">
+                        <p class="card-category">Action</p>
+                        <h3 class="card-title">Bully bully-anniversary-edition</h3>
+                        <p class="card-downloads">10k+ Downloads</p>
+                    </div>
+                    <a href="bully-details.html" class="download-btn-small">↓ Download</a>
+                </div>
+
+            </div>
+        </main>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 LUCKYX MODS. All rights reserved.</p>
+        <p>
+            <a href="mailto:luckyperete@gmail.com">Contact Us</a> |
+            <a href="#">DMCA</a>
+        </p>
+    </footer>
+
+    <a href="#" id="backToTopBtn" class="back-to-top-btn" title="Back to Top" role="button">↑</a>
+
+    <script>
+        // === 1. GET ALL REQUIRED ELEMENTS ===
+        const searchInput = document.getElementById('searchInput');
+        const appCards = document.querySelectorAll('.app-item');
+        const backToTopBtn = document.getElementById('backToTopBtn');
+        const categoryLinks = document.querySelectorAll('.category-list a');
+        const noResultsMessage = document.getElementById('noResults');
+
+        // State variable to remember the current category when searching
+        let currentActiveCategory = 'all';
+
+        // === 2. MAIN FILTER AND SEARCH LOGIC ===
+        function filterApps(categoryOverride = null) {
+            // If a category was clicked, update our state. Otherwise, use the existing state.
+            if (categoryOverride) {
+                currentActiveCategory = categoryOverride.toLowerCase();
+            }
+
+            const searchTerm = searchInput.value.toLowerCase();
+            let visibleCount = 0; // Track how many items are showing
+
+            // Highlight the active category link in the sidebar
+            categoryLinks.forEach(link => {
+                if (link.getAttribute('data-category-filter').toLowerCase() === currentActiveCategory) {
+                    link.classList.add('active');
+                } else {
+                    link.classList.remove('active');
+                }
+            });
+
+            // Filter the cards
+            appCards.forEach(card => {
+                const cardText = card.textContent.toLowerCase();
+                // Ensure we are comparing lowercase strings
+                const cardCategory = card.getAttribute('data-category').toLowerCase();
+
+                const matchesSearch = cardText.includes(searchTerm);
+                const matchesCategory = (currentActiveCategory === 'all' || cardCategory === currentActiveCategory);
+
+                if (matchesSearch && matchesCategory) {
+                    card.style.display = 'flex'; // Or whatever your default is (block/flex)
+                    visibleCount++;
+                } else {
+                    card.style.display = 'none';
+                }
+            });
+
+            // Handle the Empty State message
+            if (visibleCount === 0) {
+                noResultsMessage.style.display = 'block';
+            } else {
+                noResultsMessage.style.display = 'none';
+            }
+        }
+
+        // === 3. BACK TO TOP LOGIC ===
+        window.onscroll = function () {
+            if (document.body.scrollTop > 200 || document.documentElement.scrollTop > 200) {
+                backToTopBtn.style.display = "flex";
+            } else {
+                backToTopBtn.style.display = "none";
+            }
+        };
+
+        backToTopBtn.addEventListener('click', function (e) {
+            e.preventDefault();
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+
+        // === 4. ATTACH EVENT LISTENERS ===
+        // Notice we don't pass an argument here, so it relies on currentActiveCategory
+        searchInput.addEventListener('input', () => filterApps());
+
+        categoryLinks.forEach(link => {
+            link.addEventListener('click', function (e) {
+                e.preventDefault();
+                const category = this.getAttribute('data-category-filter');
+                filterApps(category);
+            });
+        });
+
+        filterApps(); // Initial run
+        const themeToggle = document.getElementById('theme-toggle');
+        themeToggle.addEventListener('click', () => {
+            document.body.classList.toggle('dark-theme');
+            const isDark = document.body.classList.contains('dark-theme');
+            themeToggle.textContent = isDark ? '☀️' : '🌙';
+            localStorage.setItem('theme', isDark ? 'dark' : 'light');
+        });
+
+        // Check for saved user preference on load
+        if (localStorage.getItem('theme') === 'dark') {
+            document.body.classList.add('dark-theme');
+            themeToggle.textContent = '☀️';
+        }
+        function shareLink() {
+            if (navigator.share) {
+                navigator.share({
+                    title: document.title,
+                    text: 'Check out this awesome mod on LuckyX!',
+                    url: window.location.href
+                }).then(() => console.log('Successful share'))
+                    .catch((error) => console.log('Error sharing', error));
+            } else {
+                alert("Copy this link to share: " + window.location.href);
+            }
+        }
+        document.addEventListener('DOMContentLoaded', function () {
+            const modal = document.getElementById("requestModal");
+            const openBtn = document.getElementById("openRequest");
+            const closeBtn = document.querySelector(".close-button");
+
+            // Debugging: This will tell us if the button is found
+            if (!openBtn) {
+                console.error("The button with ID 'openRequest' was not found!");
+                return;
+            }
+
+            // Open modal
+            openBtn.onclick = function (e) {
+                e.preventDefault(); // Stop any jumping
+                modal.style.display = "block";
+            };
+
+            // Close modal when clicking (x)
+            if (closeBtn) {
+                closeBtn.onclick = function () {
+                    modal.style.display = "none";
+                };
+            }
+
+            // Close modal when clicking outside the box
+            window.onclick = function (event) {
+                if (event.target == modal) {
+                    modal.style.display = "none";
+                }
+            };
+        });
+        // Add this to the bottom of the script in Catalog.html
+        window.addEventListener('DOMContentLoaded', () => {
+            const urlParams = new URLSearchParams(window.location.search);
+            const searchQuery = urlParams.get('search');
+
+            if (searchQuery) {
+                searchInput.value = searchQuery;
+                filterApps(); // Trigger the filter immediately
+            }
+        });
+    </script>
+    <div id="requestModal" class="modal">
+        <div class="modal-content">
+            <span class="close-button">&times;</span>
+            <h2>Request a Mod</h2>
+            <p>Can't find what you're looking for? Let us know!</p>
+
+            <form action="https://formspree.io/f/xnjblrne" method="POST">
+                <input type="text" name="app_name" placeholder="Game Name" required>
+
+                <textarea name="message" placeholder="What features do you want?" required></textarea>
+
+                PICTURE OF THE APP: <p style="color: #00ff0d; font-weight: 300;">Optional</p>
+                <input type="file" name="upload" optional>
+                </label>
+
+                <button type="submit" class="final-download-btn">Send Request</button>
+            </form>
+
+        </div>
+    </div>
+</body>
+
+</html>

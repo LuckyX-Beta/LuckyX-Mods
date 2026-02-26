@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GTA: San Andreas - Definitive | LUCKYX MODS</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <script>
+        (function () {
+            const savedTheme = localStorage.getItem('theme');
+            if (savedTheme === 'dark') {
+                document.body.classList.add('dark-theme');
+            }
+        })();
+    </script>
+
+    <header class="light-header">
+        <a href="Catalog.html" style="text-decoration:none;">
+            <h1 class="logo-text">LUCKYX</h1>
+        </a>
+
+        <div class="header-search">
+            <input type="text" id="detailSearch" placeholder="Search mods..." class="header-search-input">
+        </div>
+
+        <nav class="top-nav">
+            <a href="Catalog.html">Catalog</a>
+            <button id="theme-toggle"
+                style="cursor:pointer; background:none; border:none; font-size:1.2rem;">🌙</button>
+            <a href="javascript:void(0)" id="openRequest">Request</a>
+        </nav>
+        <img src="logox.png" alt="Emperor Anonymous Logo" class="header-logo">
+    </header>
+
+    <main class="container">
+        <div class="app-detail-header">
+            <img src="Icons/gta sa defi icon.webp" alt="GTA SA Icon" class="detail-icon">
+            <div class="detail-info-block">
+                <h1 class="app-detail-title">GTA: San Andreas - Definitive</h1>
+                <p class="app-detail-meta">v 1.86.44 | Rockstargames</p>
+                <div class="app-detail-rating">⭐️⭐️⭐️⭐️⭐️ (52.7K Reviews)</div>
+                <p class="app-detail-category">Category: Action / Open World</p>
+            </div>
+
+            <div class="download-sidebar">
+                <p class="download-text">Fast, secure, and ready to play.</p>
+                <a href="https://files.modyolo.com/GTA%20San%20Andreas%20Netflix/gta-san-andreas-definitive-edition-netflix_gta-sa-definitive-edition-netflix-%20v1.86.44544238%20-.apks"
+                    class="final-download-btn">
+                    ↓ Download
+                </a>
+                <button onclick="shareLink()" class="download-btn-small"
+                    style="margin-top:10px; width:100%; border:none; cursor:pointer;">🔗 Share Mod</button>
+                <p class="disclaimer">Requires Android 11.0+</p>
+            </div>
+        </div>
+
+        <div class="screenshot-gallery-container">
+            <div id="screenshotGallery" class="screenshot-gallery">
+                <img src="previews/gta sa de 1.webp" alt="GTA Preview 1">
+                <img src="previews/gta de 2.webp" alt="GTA Preview 2">
+                <img src="previews/gta de 3.webp" alt="GTA Preview 3">
+                <img src="previews/gta de 4.webp" alt="GTA Preview 4">
+            </div>
+        </div>
+
+        <div class="app-content-area">
+            <div class="specs-box-section">
+                <h2>App Information</h2>
+                <div class="specs-grid">
+                    <p>Updated On:</p>
+                    <p>Nov 4, 2025</p>
+                    <p>Google Play ID:</p>
+                    <p>com.rockstargames.gtasa.light</p>
+                    <p>Category:</p>
+                    <p>Action / Crime</p>
+                    <p>Version:</p>
+                    <p>1.86.44</p>
+                    <p>Size:</p>
+                    <p>6.44 GB</p>
+                    <p>MOD Features:</p>
+                    <p style="color: #2ecc71; font-weight: 700;">Full game / Netflix Bypass</p>
+                    <p>Requires:</p>
+                    <p>Android 11.0</p>
+                </div>
+            </div>
+
+            <div class="description-section">
+                <h2>Description</h2>
+                <p>Five years ago, Carl ‘CJ’ Johnson escaped the haze of Los Santos, San Andreas...a city tearing itself
+                    apart with gang trouble, drugs, and corruption. Now, it's the early 90s. CJ’s got to go home - his
+                    mother has been murdered, his family has fallen apart, and his childhood friends are all heading
+                    towards disaster.</p>
+                <p>Experience the blockbuster classic, updated for a new generation, now with across-the-board
+                    enhancements including brilliant new lighting and environmental upgrades, high-resolution textures,
+                    increased draw distances, Grand Theft Auto V-style controls and targeting, and much more.</p>
+            </div>
+        </div>
+    </main>
+
+    <div id="requestModal" class="modal">
+        <div class="modal-content">
+            <span class="close-button">&times;</span>
+            <h2>Request a Mod</h2>
+            <form action="https://formspree.io/f/xnjblrne" method="POST">
+                <input type="text" name="app_name" placeholder="Game Name" required>
+                <textarea name="message" placeholder="What features do you want?" required></textarea>
+                PICTURE OF THE APP: <p style="color: #00ff0d; font-weight: 300;">Optional</p>
+                <input type="file" name="upload" optional>
+                </label>
+                <button type="submit" class="final-download-btn">Send Request</button>
+            </form>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 LUCKYX MODS. All rights reserved.</p>
+        <p><a href="mailto:luckyperete@gmail.com">Contact Us</a> | <a href="#">DMCA</a></p>
+    </footer>
+
+    <script>
+        // THEME TOGGLE LOGIC
+        const themeToggle = document.getElementById('theme-toggle');
+        const savedTheme = localStorage.getItem('theme');
+        if (savedTheme === 'dark') themeToggle.textContent = '☀️';
+
+        themeToggle.addEventListener('click', () => {
+            document.body.classList.toggle('dark-theme');
+            const isDark = document.body.classList.contains('dark-theme');
+            themeToggle.textContent = isDark ? '☀️' : '🌙';
+            localStorage.setItem('theme', isDark ? 'dark' : 'light');
+        });
+
+        // MODAL LOGIC
+        const modal = document.getElementById("requestModal");
+        const openBtn = document.getElementById("openRequest");
+        const closeBtn = document.querySelector(".close-button");
+        openBtn.onclick = () => modal.style.display = "block";
+        closeBtn.onclick = () => modal.style.display = "none";
+        window.onclick = (event) => { if (event.target == modal) modal.style.display = "none"; }
+
+        // SHARE LOGIC
+        function shareLink() {
+            if (navigator.share) {
+                navigator.share({ title: 'GTA SA Definitive Mod', url: window.location.href });
+            } else {
+                alert("Link: " + window.location.href);
+            }
+        }
+
+        // SEARCH REDIRECT
+        const detailSearch = document.getElementById('detailSearch');
+        detailSearch.addEventListener('keypress', function (e) {
+            if (e.key === 'Enter') {
+                window.location.href = `Catalog.html?search=${encodeURIComponent(detailSearch.value)}`;
+            }
+        });
+    </script>
+</body>
+
+</html>

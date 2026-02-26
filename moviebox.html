@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MovieBox APK | Details - EMPEROR ANONYMOUS</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <script>
+        (function () {
+            const savedTheme = localStorage.getItem('theme');
+            if (savedTheme === 'dark') {
+                document.body.classList.add('dark-theme');
+            }
+        })();
+    </script>
+
+    <header class="light-header">
+        <a href="Catalog.html" style="text-decoration:none;">
+            <h1 class="logo-text">LUCKYX</h1>
+        </a>
+
+        <div class="header-search">
+            <input type="text" id="detailSearch" placeholder="Search movies..." class="header-search-input">
+        </div>
+
+        <nav class="top-nav">
+            <a href="Catalog.html">Catalog</a>
+            <button id="theme-toggle"
+                style="cursor:pointer; background:none; border:none; font-size:1.2rem;">🌙</button>
+            <a href="javascript:void(0)" id="openRequest">Request</a>
+        </nav>
+        <img src="logox.png" alt="Emperor Anonymous Logo" class="header-logo">
+    </header>
+
+    <main class="container">
+        <div class="app-detail-header">
+            <img src="Icons/MOVIE BOX icon.jpeg" alt="MovieBox Icon" class="detail-icon">
+            <div class="detail-info-block">
+                <h1 class="app-detail-title">MovieBox APK</h1>
+                <p class="app-detail-meta">Version: 9.43.0 | Size: 48 MB</p>
+                <div class="app-detail-rating">⭐️⭐️⭐️⭐️⭐️ (250K Reviews)</div>
+                <p class="app-detail-category">Category: Entertainment / Streaming</p>
+            </div>
+
+            <div class="download-sidebar">
+                <p class="download-text">Stream latest movies for free.</p>
+                <a href="https://dl.moviesbox.com.co/moviebox-v3.1-moviesbox.com.co-official.apk"
+                    class="final-download-btn">
+                    ↓ Download APK
+                </a>
+                <button onclick="shareLink()" class="download-btn-small"
+                    style="margin-top:10px; width:100%; border:none; cursor:pointer;">🔗 Share App</button>
+                <p class="disclaimer">Requires Android 5.0+</p>
+            </div>
+        </div>
+
+        <div class="app-content-area">
+            <div class="specs-box-section">
+                <h2>App Information</h2>
+                <div class="specs-grid">
+                    <p>Updated On:</p>
+                    <p>November 20, 2025</p>
+                    <p>Google Play ID:</p>
+                    <p>com.moviebox.pro.android</p>
+                    <p>Category:</p>
+                    <p>Video Streaming</p>
+                    <p>Version:</p>
+                    <p>9.43.0</p>
+                    <p>Size:</p>
+                    <p>48 MB</p>
+                    <p>MOD Features:</p>
+                    <p style="color: #2ecc71; font-weight: 700;">No Ads / VIP Unlocked</p>
+                    <p>Requires:</p>
+                    <p>Android 5.0+</p>
+                </div>
+            </div>
+
+            <div class="description-section">
+                <h2>About MovieBox APK</h2>
+                <p>Are you searching for a high-quality, easy-to-use movie streaming app that offers the latest films?
+                    MovieBox is a world-class entertainment hub on your mobile device. Beyond films, the app also
+                    broadcasts live sports events, including global football matches.</p>
+
+                <h3>Watch Movies Anytime, Anywhere</h3>
+                <p>Designed for mobile use with a host of exciting features, MovieBox allows you to enjoy movies even
+                    without an internet connection. Just download what you want beforehand, and watch offline during
+                    your commute or travels.</p>
+
+                <h3>Massive Library & Live Sports</h3>
+                <p>MovieBox organizes content clearly by theme and genre. Action, drama, romance, or even anime—it’s all
+                    here. Plus, the <strong>Live</strong> section features real-time sports broadcasts for the ultimate
+                    fans.</p>
+
+                <h3>Advanced Video Player</h3>
+                <ul>
+                    <li><strong>Video Scrubbing:</strong> Swipe left or right to seek effortlessly.</li>
+                    <li><strong>Speed Adjustment:</strong> Customize playback speed with one tap.</li>
+                    <li><strong>Miniplayer:</strong> Watch while using other apps via Picture-in-Picture.</li>
+                    <li><strong>Subtitles:</strong> Multi-language support with real-time translation.</li>
+                </ul>
+            </div>
+
+            <div class="features-section">
+                <h2>MOD Features</h2>
+                <ul class="mod-list">
+                    <li>✅ VIP / Premium Features Unlocked</li>
+                    <li>✅ No Advertisements</li>
+                    <li>✅ No Geographic Restrictions</li>
+                    <li>✅ 4K / 1080p Streaming Enabled</li>
+                </ul>
+            </div>
+        </div>
+    </main>
+
+    <div id="requestModal" class="modal">
+        <div class="modal-content">
+            <span class="close-button">&times;</span>
+            <h2>Request a Mod</h2>
+            <form action="https://formspree.io/f/xnjblrne" method="POST">
+                <input type="text" name="app_name" placeholder="Game Name" required>
+                <textarea name="message" placeholder="What features do you want?" required></textarea>
+                PICTURE OF THE APP: <p style="color: #00ff0d; font-weight: 300;">Optional</p>
+                <input type="file" name="upload" optional>
+                </label>
+                <button type="submit" class="final-download-btn">Send Request</button>
+            </form>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 LUCKYX MODS. All rights reserved.</p>
+        <p><a href="mailto:luckyperete@gmail.com">Contact Us</a> | <a href="#">Privacy Policy</a></p>
+    </footer>
+
+    <script>
+        // THEME TOGGLE
+        const themeToggle = document.getElementById('theme-toggle');
+        const savedTheme = localStorage.getItem('theme');
+        if (savedTheme === 'dark') themeToggle.textContent = '☀️';
+
+        themeToggle.addEventListener('click', () => {
+            document.body.classList.toggle('dark-theme');
+            const isDark = document.body.classList.contains('dark-theme');
+            themeToggle.textContent = isDark ? '☀️' : '🌙';
+            localStorage.setItem('theme', isDark ? 'dark' : 'light');
+        });
+
+        // MODAL LOGIC
+        const modal = document.getElementById("requestModal");
+        const openBtn = document.getElementById("openRequest");
+        const closeBtn = document.querySelector(".close-button");
+        openBtn.onclick = () => modal.style.display = "block";
+        closeBtn.onclick = () => modal.style.display = "none";
+        window.onclick = (event) => { if (event.target == modal) modal.style.display = "none"; }
+
+        // SHARE LOGIC
+        function shareLink() {
+            if (navigator.share) {
+                navigator.share({ title: 'MovieBox Pro Mod', url: window.location.href });
+            } else {
+                alert("Link: " + window.location.href);
+            }
+        }
+
+        // SEARCH REDIRECT
+        const detailSearch = document.getElementById('detailSearch');
+        detailSearch.addEventListener('keypress', function (e) {
+            if (e.key === 'Enter') {
+                window.location.href = `Catalog.html?search=${encodeURIComponent(detailSearch.value)}`;
+            }
+        });
+    </script>
+</body>
+
+</html>
